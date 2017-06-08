@@ -1,21 +1,21 @@
 1. **_Introduction_**
-2. ***Data - *** details on the decision rules used in the raw data preparation and student record validation.
+2. **_Data - _** details on the decision rules used in the raw data preparation and student record validation.
   a. Longitudinal Data - why we need long data student history.  Includes student N size tables
   - *Alternate report formulations*
     *  Grade-level only STATE
     *  EOCT STATE
-3. ***Analytics - *** introduce some of the basic statistical methods and the computational process implemented in the annual analyses.
+3. **_Analytics - _** introduce some of the basic statistical methods and the computational process implemented in the annual analyses.
   a. Data Preparation
   b. Data Analysis
     i. Update STATE meta-data in SGPstateData
     ii. Create SGP configurations (basic elements and norm group preferencing)
     iii. Conduct SGP analyses (what `SGP` package functions were used)
-4. ***Goodness of Fit - *** how well the statistical models used to produce SGPs fit students' data.
+4. **_Goodness of Fit - _** how well the statistical models used to produce SGPs fit students' data.
   a.  Uncorrected Cohort referenced fit
   b.  Baseline referenced fit
   c.  SIMEX/Ranked SIMEX fit
   d.  Growth and Prior Achievement at the Student Level (correlations between SGP and prior scores)
-5. ***SGP Results - ***  basic descriptive statistics at both the state and school levels.
+5. **_SGP Results - _**  basic descriptive statistics at both the state and school levels.
   a. Statewide results
     i.  Uncorrected Cohort results
     ii. Baseline referenced results
@@ -29,4 +29,4 @@
   - *Alternate report formulations*
     *  Grade-level only STATE
     *  End-of-Course Testing STATE
-6. ***SGP Targets/Projections - ***  basic description of SGP projections and statistics regarding SGP targets for the STATE.
+6. **_SGP Targets/Projections - _**  basic description of SGP projections and statistics regarding SGP targets for the STATE.

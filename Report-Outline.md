@@ -1,4 +1,4 @@
-1. ***Introduction***
+1. **_Introduction_**
 2. ***Data - *** details on the decision rules used in the raw data preparation and student record validation.
   a. Longitudinal Data - why we need long data student history.  Includes student N size tables
   - *Alternate report formulations*

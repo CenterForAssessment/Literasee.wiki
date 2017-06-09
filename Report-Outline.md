@@ -9,7 +9,9 @@
 3. **_Analytics -_** introduce some of the basic statistical methods and the computational process implemented in the annual analyses.
 
     a. Data Preparation
+
     b. Data Analysis
+
       i. Update STATE meta-data in SGPstateData
       ii. Create SGP configurations (basic elements and norm group preferencing)
       iii. Conduct SGP analyses (what `SGP` package functions were used)

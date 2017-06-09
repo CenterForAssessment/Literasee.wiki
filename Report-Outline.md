@@ -1,10 +1,11 @@
 1. **_Introduction_**
 2. **_Data -_** details on the decision rules used in the raw data preparation and student record validation.
 
-  a. Longitudinal Data - why we need long data student history.  Includes student N size tables
-  - *Alternate report formulations*
-    *  Grade-level only STATE
-    *  EOCT STATE
+    a. Longitudinal Data - why we need long data student history.  Includes student N size tables
+    * *Alternate report formulations*
+      * Grade-level only STATE
+      * EOCT STATE
+
 3. **_Analytics -_** introduce some of the basic statistical methods and the computational process implemented in the annual analyses.
 
   a. Data Preparation
